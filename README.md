@@ -113,7 +113,7 @@ Watch the Snake Game gameplay recording:
 
 [Click Here to Watch Gameplay](https://drive.google.com/file/d/1-3WjMMFIoUYagINadV7h-oQOMA-JeFnP/view?usp=sharing)
 
-## 👩‍💻 Author
+##  Author
 
 **DEVDATTA DESAI**
 
